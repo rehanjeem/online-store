@@ -1,5 +1,7 @@
 # Online Store (Demo)
 
+![Screenshot](screenshot.png)
+
 Product list, shopping cart, order form and an admin page to add or remove products and view orders. No online payment.
 
 **Tech:** PHP 8, MySQL/MariaDB, PDO prepared statements, CSRF protection, hashed admin password.
